@@ -1,0 +1,6 @@
+@ApiTempoVetranoDio_HostAddress = http://localhost:5289
+
+GET {{ApiTempoVetranoDio_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
