@@ -32,3 +32,9 @@ steps:
   displayName: 'Build Solution'
   
 
+- task: Docker@2
+  inputs:
+    containerRegistry: 'acrapidemovetrano'
+    repository: 'api-dio-vetrano'
+    command: 'buildAndPush'
+    Dockerfile: './ApiTempoVetranoDio/ApiTempoVetranoDio/Dockerfile'
