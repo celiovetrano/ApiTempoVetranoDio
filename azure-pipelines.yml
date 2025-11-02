@@ -10,9 +10,9 @@ pool:
   vmImage: ubuntu-latest
 
 variables:
-  solution: "*.sln"
-  buildPlataform: "Any CPU"
-  buildConfiguration: "Realise"
+  solution: '*.sln'
+  buildPlataform: 'Any CPU'
+  buildConfiguration: 'Realise'
 
 steps:
 - script: echo Hello, world!
